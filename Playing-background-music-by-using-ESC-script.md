@@ -1,0 +1,1 @@
+See that [comment](https://github.com/godotengine/escoria/issues/35#issuecomment-372160900) how to do this.
