@@ -14,4 +14,6 @@ but this would not work in our case, because we need access to the loaded invent
 
 ![adpat HUD visibility](https://github.com/The-Villains/techdoc/raw/master/screenshots/02_trailer/02-01-04-game-hud-adapt.JPG)
 
+*Update*: Actually it can be done easier, as described [here](https://github.com/The-Villains/MajorelleMysteryApp/blob/master/docs/esc_reference.md): `set_hud_visible visible`
+
 so we change visibility of inventory and action button dependent on the set variable values in our scene 
