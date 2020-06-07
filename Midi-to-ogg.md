@@ -2,4 +2,4 @@ Because we want to have a piano playing in the background and Jane Mayorelle use
 
 Unfortunately it used choir sounds instead of piano but we change this with [https://www.midieditor.org](Midi Editor)
 
-Finally you transform that midi file to ogg by using [https://www.onlineconverter.com/midi](an online midi to ogg conversion tool).
+Finally you transform that midi file to ogg by using [an online midi to ogg conversion tool](https://www.onlineconverter.com/midi).
